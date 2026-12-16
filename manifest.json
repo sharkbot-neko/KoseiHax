@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "KoseiHax",
+  "version": "1.0.0",
+  "description": "個性診断とかいうゲームの謎Mod",
+  "content_scripts": [
+    {
+      "matches": ["https://kosei.bagakingu38.workers.dev/*"],
+      "js": ["content.js"],
+      "world": "MAIN"
+    }
+  ],
+  "permissions": ["storage"]
+}
